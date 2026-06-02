@@ -105,7 +105,13 @@ while True:
                 else:
                     status_potencia = "CRITICO"
                     print("CRITICO")
-                    print(f"Saldo de potência negativo: {saldo}W — consumo excedendo geração!")        
+                    print(f"Saldo de potência negativo: {saldo}W — consumo excedendo geração!")  
+                print("=================================================================================")
+                if status_potencia == "CRITICO":
+                    status_missao = "CRITICO"
+                    print(f"Status da Missao: O status da missao se encontra {status_missao}, consumo excedendo a geração!")
+                else:
+                    print(f"Status da Missao: {status_missao}")      
             case 5:
                 print("=================================================================================")
                 print("=============== RELATORIO FINAL ===============")
@@ -113,7 +119,10 @@ while True:
                 print(f"Energia: {status_energia}")
                 print(f"Fonte de Energia: {fonte}") 
                 print(f"Comunicacao: {status_comunicacao}")
-                print(f"Potencia: {status_potencia}")
+                if potencia != "NAO ENCONTRADA":
+                    print(f"Potencia: {status_potencia} ({potencia:.2f}W gerados)")
+                else:
+                    print(f"Potencia: {status_potencia}")
                 if status_temperatura == "CRITICO" or status_energia == "CRITICO" or status_comunicacao == "CRITICO" or status_potencia == "CRITICO":
                     status_missao = "CRITICO"
                     print(f"Status da Missao: {status_missao}. Resolva os problemas mencionados")
