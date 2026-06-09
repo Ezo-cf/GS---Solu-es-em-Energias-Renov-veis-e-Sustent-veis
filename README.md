@@ -18,8 +18,9 @@ python Simulador.py
 - **Potência** — calcula geração x consumo dos painéis solares
 
 ##  Integrantes
-- Nome completo 1
-- Nome completo 2
+- Enzo Christino de Freitas | RM: 572037
+- David Gabriel | RM: 574147
+- João Lucas | RM: 571355
 
 ##  Vídeo demonstrativo
-[Assistir no YouTube](https://youtu.be/SEU_LINK_AQUI)
+https://youtu.be/lUh-2CegmtI
